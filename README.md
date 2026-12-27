@@ -5,8 +5,12 @@ implemented by codex GPT-6.2-Sol low
 
 8 - 1(fixed volume) + noise shaping
 
-L: PWM2
-R: PWM1
+
+8bit 32kHz works fine on Linux
+but iPad 11th with iPadOS 27.3.1 treats as 16bit 32kHz and output is distorted
+
+- L: PWM2
+- R: PWM1
 
 ## requirements
 - compiler: [sdcc](https://sdcc.sourceforge.net/)
