@@ -1,5 +1,12 @@
-# CH552 SDCC Example
-WCH CH552
+# CH552 USB DAC
+implemented by codex GPT-6.2-Sol low
+
+8bit 16kHz USB DAC with CH552P
+
+8 - 1(fixed volume) + noise shaping
+
+L: PWM2
+R: PWM1
 
 ## requirements
 - compiler: [sdcc](https://sdcc.sourceforge.net/)
